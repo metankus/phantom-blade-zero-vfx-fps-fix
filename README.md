@@ -39,4 +39,4 @@ files and saves are never modified.
 
 ## More mods
 
-Other ultrawide fixes and mods: [Kejczo/Mods](https://github.com/Kejczo/Mods).
+Other ultrawide fixes and mods: [metankus/Mods](https://github.com/metankus/Mods).
